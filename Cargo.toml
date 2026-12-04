@@ -31,7 +31,7 @@ vgi = { version = "0.53.2", default-features = false }
 vgi-rpc = { version = "0.33.1", default-features = false, features = ["macros"] }
 arrow = { version = "59.2", default-features = false, features = ["ipc"] }
 arrow-array = "59.2"
-arrow-buffer = "59.2"
+arrow-buffer = "60.2"
 arrow-data = "59.2"
 arrow-schema = "59.2"
 arrow-select = "59.2"
