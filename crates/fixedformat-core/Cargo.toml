@@ -22,7 +22,7 @@ flate2 = "1"
 # crate natively, pure-Rust `ruzstd` on wasm32 (no C toolchain for that target).
 # Both read/write the standard frame format, so output is interchangeable.
 [target.'cfg(not(target_arch = "wasm32"))'.dependencies]
-zstd = "0.13"
+zstd = "0.14"
 
 [target.'cfg(target_arch = "wasm32")'.dependencies]
 ruzstd = "0.9"
